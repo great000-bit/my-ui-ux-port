@@ -1,0 +1,4 @@
+import { ProjectFeature } from '../components/projects/ProjectFeature'
+import { Seo } from '../components/Seo'
+import { projects } from '../data/projects'
+export default function Work() { return <><Seo title="Selected Work — Great Emman Wori" description="Selected product design and UI/UX case studies by Great Emman Wori." path="/work" /><header className="page-intro"><p>Selected work / 2026</p><h1>Products shaped<br />with <em>intention.</em></h1><div className="page-intro__note"><span>03 published projects</span><p>A focused selection of product experiences across mobile, dashboard and onboarding contexts.</p></div></header><section className="work-list">{projects.map((project, i) => <ProjectFeature key={project.slug} project={project} variant={i === 0 ? 'mobile' : i === 1 ? 'dashboard' : 'flow'} />)}</section></> }
